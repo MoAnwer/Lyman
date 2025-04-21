@@ -1,0 +1,134 @@
+@import url('../core/main.css');
+
+
+body {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  height: 100vh;
+}
+
+.log {
+  display: flex;
+  justify-content: space-between;
+  padding: 0 .5em 0 0;
+  gap: 1em;
+  box-shadow: 0px 1px 10px #0002;
+}
+
+.log .img {
+  display: flex;
+  padding: 2em;
+  align-items: center;
+  justify-content: center;
+  background-color: var(--main-color);
+}
+
+.log .img img {
+  max-width: 100%;
+  width: 400px;
+}
+
+.log form {
+  height: 430px;
+  padding: 2em;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  background-color: white;
+}
+
+.sign-form {
+  height: 550px;
+}
+
+.sign-form form {
+  height: 100%;
+}
+
+.log form h1 {
+  margin-bottom: 1em;
+  text-align: right;
+  padding-right: .5em;
+  border-right: 5px solid var(--main-color);
+}
+
+.log form input {
+  padding: 1em;
+  width: 400px;
+  border: 2px solid #ddd;
+  margin: 10px 0;
+  border-radius: .5em;
+  outline: none;
+}
+
+.log form input:focus {
+  border: 2px solid var(--main-color);
+}
+
+.log form input[type='submit'] {
+  outline: none;
+  font-size: 18px;
+  padding: .6em;
+  margin: 1em 0 1em 0;
+  background-color: var(--main-color);
+  color: white;
+  border: none;
+  cursor: pointer;
+}
+
+
+.log form span {
+  color: var(--p-color);
+}
+
+.log form span a {
+  text-decoration: none;
+  color: var(--main-color);
+  margin-right: .2em;
+}
+
+.log form span a:hover {
+  text-decoration: underline;
+}
+
+@media (max-width: 520px) {
+  .log {
+    width: 300px;
+  }
+
+  .log * {
+    width: 100%;
+  }
+
+  .log form input {
+    width: 100%;
+  }
+}
+
+@media (max-width: 998px) {
+  .log {
+    padding: 0;
+    flex-wrap: wrap;
+    flex-direction: column-reverse;
+  }
+}
+
+.error {
+  background: var(--main-color);
+  color: white !important;
+  position: fixed;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  top: 10px;
+  padding: 10px 20px;
+  border-radius: 20px;
+  box-shadow: 0px 2px 10px #0002;
+}
+
+.error p , .error i {
+  font-size: 20px;
+  color: white !important;
+  font-weight: 300;
+}

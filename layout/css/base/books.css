@@ -1,0 +1,111 @@
+@import url('../layout/header.css');
+@import url('../layout/footer.css');
+@import url("../layout/mobileHeader.css");
+@import url("../layout/landing.css");
+@import url("../core/mainTitle.css");
+@import url('../core/main.css');
+
+/* ================================================================ */
+
+.landing {
+  background-image: url(../../image/student.jpg);
+  background-position: 50%;
+}
+
+.stages {
+  padding: 5em 0px;
+}
+
+.stages .stage-title {
+  padding: .5em;
+  margin: 0 1em;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+}
+
+.stages .stage-title h2 {
+  position: relative;
+  font-size: 1.7em;
+  font-weight: 500;
+}
+
+.stages .stage-title h2::after {
+  content: "";
+  position: absolute;
+  width: 100%;
+  height: 1.8px;
+  bottom: -15px;
+  left: 0%;
+  background-color: #c5c5c5;
+}
+
+.stages .stage-title h2::before {
+  content: "";
+  position: absolute;
+  width: 35px;
+  height: 10px;
+  bottom: -19px;
+  border-radius: 40px;
+  left: 36%;
+  background-color: var(--main-color);
+  z-index: 2;
+}
+
+.stages .container {
+  margin-top: 5em;
+  margin-bottom: 5em;
+}
+
+
+.books {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(250px, 1fr));
+  align-items: center;
+  justify-content: center;
+  gap: .7em;
+}
+
+.book {
+  display: flex;
+  flex-direction: column;
+  height: 180px;
+}
+
+.book .head {
+  height: 140px;
+  display: block;
+  background-color: var(--main-color);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.book .head i {
+  color: white;
+  font-size: 2em;
+}
+
+.book .text-content {
+  display: flex;
+  flex-direction: column;
+  padding: 7px 10px;
+  background: #f3f3f3;
+}
+
+.book .text-content a {
+  color: black;
+  font-size: 19px;
+  text-decoration: none;
+}
+
+.book .text-content a:hover {
+  color: var(--main-color);
+}
+
+.book .text-content .class {
+  color: #777;
+  margin: 3px 0px;
+  font-size: 14px;
+}

@@ -1,0 +1,130 @@
+@import url('../layout/header.css');
+@import url("../layout/mobileHeader.css");
+@import url("../layout/footer.css");
+@import url("../layout/landing.css");
+@import url('../core/main.css');
+
+/* =================================================================== */
+
+.landing {
+  background-image: url(../../image/student.jpg);
+  background-position: 50%;
+}
+
+
+.stages {
+  padding: 5em 0px;
+}
+
+.stages .stage-title {
+  padding: .5em;
+  margin: 0 1em;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+}
+
+.stages .stage-title h2 {
+  position: relative;
+  font-size: 1.7em;
+  font-weight: 500;
+}
+
+.stages .stage-title h2::after {
+  content: "";
+  position: absolute;
+  width: 100%;
+  height: 1.8px;
+  bottom: -15px;
+  left: 0%;
+  background-color: #c5c5c5;
+}
+
+.stages .stage-title h2::before {
+  content: "";
+  position: absolute;
+  width: 35px;
+  height: 10px;
+  bottom: -19px;
+  border-radius: 40px;
+  left: 36%;
+  background-color: var(--main-color);
+  z-index: 2;
+}
+
+.stages .container {
+  margin-top: 5em;
+  margin-bottom: 5em;
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+  align-items: center;
+  justify-content: center;
+  gap: .7em;
+}
+
+.stages .container .class {
+  color: white;
+  border-bottom: 3px solid #303030;
+  text-decoration: none;
+  cursor: pointer;
+  box-shadow: 0px 0px 10px #ddd;
+}
+
+.stages .container .class .class-name {
+  font-size: 1.5em;
+  height: 190px;
+  width: 100%;
+  background-color: var(--main-color);
+  color: white;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  gap: 10px;
+}
+
+.stages .container .class .class-name i {
+  font-size: 2em;
+}
+
+
+.stages .container .class .lessons-count {
+  height: 45px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 0 15px;
+}
+
+.stages .container .class .count {
+  background-color: #303030;
+  color: white;
+  padding: 4px 10px;
+  border-radius: 3px;
+  font-size: 13px;
+}
+
+.stages .container .class .lesson-title {
+  color: black;
+}
+
+.stages .container .class:hover {
+  border-color: var(--main-color);
+}
+
+.stage {
+  height: 300px;
+  padding: .5em 1em;
+  width: 300px;
+  box-shadow: 0px 0px 10px #ddd;
+  border-radius: 5px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+}
+
+.stage i {
+  font-size: 40px;
+}

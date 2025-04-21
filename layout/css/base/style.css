@@ -1,0 +1,544 @@
+@import url('../layout/header.css');
+@import url("../layout/mobileHeader.css");
+@import url('../layout/footer.css');
+@import url('../layout/SettingsBox.css');
+@import url('../core/mainTitle.css');
+@import url('../core/main.css');
+
+/* ---------------------------------------- Landing ------------------------------------------ */
+.landing {
+  background-image: url(../../image/student.jpg);
+  background-repeat: no-repeat;
+  background-size: cover;
+  background-position: 50%;
+}
+
+.landing .overly {
+  height: 100%;
+  width: 100%;
+  background-color: rgba(0, 0, 0, 0.60);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.landing .overly .content-info {
+  margin: 6.4em 0em;
+  text-align: center;
+}
+
+.landing .overly .content-info p {
+  color: white;
+  font-size: 1.2em;
+  padding: 0px 1em;
+}
+
+.landing .overly .content-info h2 {
+  color: white;
+  font-size: 3em;
+  margin: .7em auto;
+  text-shadow: 0px 3px var(--main-color), 0px 4px var(--main-color);
+}
+
+.landing .overly .btn-group {
+  margin: 2.5em 0px;
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  align-items: center;
+  gap: .7em;
+}
+
+.landing .overly .btn-group a {
+  padding: .5em 1.5em;
+  margin-left: .4em;
+  font-size: 1.1em;
+  background-color: var(--main-color);
+  color: white;
+  text-decoration: none;
+  border-radius: .5em;
+  border: 2px solid var(--main-color);
+}
+
+.landing .overly .btn-group a:hover {
+  color: white;
+  background-color: transparent;
+}
+
+
+.landing .overly .features-container {
+  display: flex;
+  align-items: flex-end;
+  flex-direction: row;
+  margin-top: 50px;
+}
+
+.landing .overly .features-box {
+  height: 250px;
+  width: 100%;
+  padding: 40px;
+  text-align: center;
+  background-color: var(--main-color);
+  line-height: 1.9;
+}
+
+.landing .overly .features-box:nth-child(odd) {
+  background-color: #ff9800;
+}
+
+.landing .overly .features-box i {
+  color: white;
+  font-size: 3em;
+}
+
+.landing .overly .features-box .feat-title {
+  color: white;
+  font-size: 1.7em;
+}
+
+.landing .overly .features-box p {
+  font-size: .8em;
+  color: white;
+}
+
+@media (max-width: 768px) {
+  .landing .overly .features-container {
+    display: none;
+  }
+
+  .landing .overly .btn-group a {
+    padding: .5em;
+  }
+}
+
+/* ------------------------------------------ vision ----------------------------------------- */
+#vision .container {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(20em, 1fr));
+  place-items: center;
+}
+
+.features-tiles-item-image {
+  margin-bottom: 1.5em;
+}
+
+.features-vision-item-image img {
+  background-color: var(--main-color);
+  border-radius: 50%;
+}
+
+.vision-item {
+  max-width: 330px;
+  box-sizing: content-box;
+  padding: .6em;
+  text-align: center;
+}
+
+.vision-item .vision-title {
+  font-size: 1.5em;
+  margin: .5em 0;
+}
+
+
+.vision-content {
+  display: flex;
+  flex-wrap: wrap;
+  flex-direction: column;
+  height: 100%;
+  padding: 2em 1em;
+  justify-content: center;
+  align-items: center;
+}
+
+.vision-content p {
+  color: var(--p-color);
+  line-height: 1.6;
+  font-size: 1em;
+}
+
+.vision {
+  padding: 0px 50px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-direction: row-reverse;
+  position: relative;
+}
+
+/* ------------------------------------ Eduction Services  ----------------------------------- */
+.cards-container {
+  text-align: center;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 1em;
+  padding: 3em 0;
+}
+
+.cards-container .services-card {
+  padding: 2em;
+  flex-grow: 1;
+  background: white;
+  position: relative;
+}
+
+.services-card .card-img img {
+  max-width: 100%;
+  width: 100px;
+}
+
+.services-card .description {
+  margin-top: 1.5em;
+  text-align: center;
+  line-height: 1.6;
+  display: flex;
+  gap: .7em;
+  flex-direction: column;
+  flex-wrap: nowrap;
+  justify-content: center;
+  align-items: center;
+}
+
+.card-img i {
+  color: var(--main-color);
+  font-size: 80px;
+}
+
+.services-card .description h5 {
+  color: var(--title-color);
+  font-size: 1.6em;
+  margin-bottom: .2em;
+}
+
+.services-card .description p {
+  color: var(--p-color);
+  font-size: 1em;
+  width: 250px;
+}
+
+/*  ------------------------------------- Articles ---------------------------------------------- */
+.articles .container {
+  display: grid;
+  align-items: center;
+  justify-content: center;
+  grid-template-columns: repeat(auto-fill, minmax(350px, 1fr));
+  gap: .8em;
+}
+
+.article {
+  border: 1px solid #ddd;
+  border-radius: 10px;
+  overflow: hidden;
+  height: 285px;
+}
+
+@media (min-width: 768px) and (max-width: 992px) {
+  .articles .container {
+    grid-template-columns: repeat(2, minmax(350px, 1fr));
+  }
+}
+
+.article .image {
+  width: 100%;
+  max-width: 100%;
+  max-height: 200px;
+  overflow: hidden;
+}
+
+.article .image img {
+  max-height: 100%;
+  max-width: 100%;
+  width: 100%;
+  transition: .32s cubic-bezier(0.215, 0.610, 0.355, 1);
+}
+
+.article .image img:hover {
+  filter: grayscale(1);
+}
+
+.article .text-content {
+  text-align: center;
+  padding: 1em;
+  display: flex;
+  flex-direction: column;
+  place-items: center;
+  text-overflow: ellipsis;
+}
+
+.article .text-content h6 {
+  font-size: 1.1em;
+}
+
+.article .text-content h6 a {
+  text-decoration: none;
+  color: var(--title-color);
+  transition: .3s ease all;
+}
+
+.article .text-content h6 a:hover {
+  color: var(--main-color);
+}
+
+.articles .btn {
+  display: block;
+  width: fit-content;
+  margin: 2em auto 0 auto;
+  padding: .5em 1.5em;
+  font-size: 1.1em;
+  text-decoration: none;
+  color: white;
+  background-color: var(--main-color);
+  border: 1px solid var(--main-color);
+  border-radius: .5em;
+}
+
+.articles .btn:hover {
+  color: var(--main-color);
+  background-color: white;
+}
+
+/*  ------------------------------------------ Classes ----------------------------------------- */
+.interactive-classes .container .cards-container {
+  margin-top: 4.5em;
+  display: flex;
+  flex-direction: row;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  position: relative;
+}
+
+.interactive-classes .container .cards-container::after {
+  content: "";
+  position: absolute;
+  left: 50%;
+  height: 90%;
+  width: 2px;
+  background-color: var(--main-color);
+  border-radius: 50px;
+}
+
+.interactive-classes .container .cards-container .col-right,
+.interactive-classes .container .cards-container .col-left {
+  width: 48%;
+}
+
+.interactive-classes .container .cards-container .col-right .card,
+.interactive-classes .container .cards-container .col-left .card {
+  text-align: justify;
+  padding: .5em 1.5em 2em 2em;
+  margin: 1.5em 0;
+  background-color: white;
+  position: relative;
+  box-shadow: 0px 3px 10px #ddd;
+}
+
+.cards-container .col-right .card {
+  border-left: .2em solid var(--main-color);
+}
+
+.cards-container .col-right .card-title {
+  text-align: end;
+}
+
+.cards-container .card-description {
+  color: var(--p-color);
+}
+
+.cards-container .col-left .card {
+  border-right: .2em solid var(--main-color);
+}
+
+.interactive-classes .container .cards-container .col-right .card::after,
+.interactive-classes .container .cards-container .col-left .card::after {
+  content: "";
+  position: absolute;
+  text-align: center;
+  top: 40%;
+  left: -13px;
+  height: 1.3em;
+  width: 1.3em;
+  border-radius: 50%;
+  border: 3px solid var(--main-color);
+  background-color: #fff;
+  z-index: 1;
+  box-shadow: 1px 2px 10px #0002;
+}
+
+.col-left .card::after {
+  right: -13px;
+}
+
+.card .card-title {
+  margin: .8em 0;
+  color: var(--main-color);
+}
+
+@media (min-width: 0) and (max-width: 768px) {
+
+  .interactive-classes .container .cards-container .col-right,
+  .interactive-classes .container .cards-container .col-left {
+    width: 100%;
+  }
+
+  .interactive-classes .container .cards-container::after {
+    display: none;
+  }
+}
+
+/*  ------------------------------------ about-us ---------------------------------------- */
+.comments {
+  background-repeat: no-repeat;
+  background-size: contain;
+}
+
+.about-us .container {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+  gap: .7em;
+}
+
+.about-us-card {
+  height: 300px;
+  position: relative;
+  padding: 0 1em .5em;
+  display: flex;
+  justify-content: space-evenly;
+  flex-direction: column;
+  border-radius: .7em;
+  background-color: var(--main-color);
+}
+
+.about-us-card .fa-quote-left {
+  position: absolute;
+  color: #ffffff29;
+  font-size: 130px;
+  bottom: 15px;
+  left: 15px;
+}
+
+.about-us-img {
+  display: flex;
+  align-items: flex-start;
+  text-align: center;
+  gap: 10px;
+  margin-bottom: 1em;
+}
+
+.about-us-img img {
+  height: 65px;
+  width: 65px;
+  padding: .3em;
+  border-radius: 50%;
+  border: 2px solid white;
+}
+
+.about-us-card .name {
+  margin-top: .5em;
+  text-align: right;
+}
+
+.about-us-card .name p:first-child {
+  font-size: 1.3em;
+  color: white;
+}
+
+.about-us-card .name p:nth-child(2) {
+  color: #eee;
+}
+
+.about-us-card .icon {
+  margin-top: 10px;
+  font-size: 13px;
+  color: gold;
+}
+
+.about-us-text-content {
+  min-height: 100px;
+}
+
+.about-us-text-content p {
+  color: #eee;
+  padding-right: 5px;
+  text-align: justify;
+}
+
+/* -------------------------- */
+.qr-box {
+  background-image: url("../../image/loop.jpg");
+  background-size: cover;
+  background-repeat: no-repeat;
+}
+
+.qr-box .overly {
+  background-color: rgba(0, 0, 0, 0.30);
+  padding: 3em 0em;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.qr-box .overly .text {
+  text-align: center;
+  line-height: 1.7;
+}
+
+.qr-box .overly .text h2 {
+  color: white;
+  font-size: 2.5em;
+  margin-bottom: .5em;
+  text-shadow: 0px 3px var(--main-color), 0px 6px var(--main-color);
+}
+
+.qr-box .overly .text p {
+  color: white;
+}
+
+.qr-box .overly .text p:not(:nth-child(2)) {
+  margin-bottom: 1.5em;
+}
+
+.qr-box .overly .text .btn {
+  text-decoration: none;
+  color: white;
+  padding: .5em 1.5em;
+  border-radius: .5em;
+  font-size: 1.1em;
+  background-color: var(--main-color);
+}
+
+.qr-box .overly .text .btn:hover {
+  background: white;
+  color: var(--main-color);
+}
+
+/*  --------------------------------- Education Issues -------------------------------------- */
+.issues-container .container {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+  gap: .7em;
+}
+
+.issue-card {
+  padding: 1em;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-direction: column;
+  text-align: center;
+  gap: .7em;
+  border-radius: .7em;
+}
+
+.issue-card p {
+  line-height: 1.7;
+  margin: 1em 0;
+  color: var(--p-color);
+  max-width: 300px;
+}
+
+.issue-card .icon {
+  font-size: 4em;
+  color: var(--main-color);
+}

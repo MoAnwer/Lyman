@@ -1,0 +1,107 @@
+@import url("../layout/header.css");
+@import url("../layout/mobileHeader.css");
+@import url("../layout/landing.css");
+@import url("../layout/footer.css");
+@import url("../core/mainTitle.css");
+@import url("../core/main.css");
+
+/* ======================================================================= */
+
+.landing {
+	background-image: url(../../image/student.jpg);
+	background-position: 50%;
+}
+
+span,
+.founder a {
+	color: var(--main-color);
+	font-weight: bold;
+}
+
+/* ====================================================== */
+
+.stats-counter .container {
+	display: grid;
+	grid-template-columns: repeat(auto-fill, minmax(260px, 1fr));
+}
+
+.stats-counter .container .stats-item {
+	display: flex;
+	align-items: center;
+	justify-content: center;
+	flex-direction: column;
+	padding: 1em;
+	margin: 2em 0;
+}
+
+.stats-item:not(:first-child) {
+	border-right: 2px solid #ddd;
+}
+
+.stats-counter .container .stats-item span {
+	font-size: 3em;
+}
+
+.stats-counter .container .stats-item p {
+	font-size: 1.4em;
+}
+
+.founder .container {
+	display: grid;
+	grid-template-columns: repeat(2, minmax(300px, 1fr));
+	align-items: center;
+	justify-content: space-between;
+	gap: 2em;
+}
+
+.founder .founder-text i {
+	text-align: center;
+	margin: 0.5em 0;
+	color: var(--main-color);
+}
+
+.founder .founder-text {
+	padding: 0 2em;
+	text-align: center;
+}
+
+.founder .founder-text .founder-title {
+	color: var(--main-color);
+	font-size: 2em;
+	margin-bottom: 1em;
+	text-align: center;
+}
+
+.founder .founder-text .founder-description {
+	line-height: 1.8;
+	text-align: justify;
+	font-size: 1.1em;
+}
+
+.founder .founder-img {
+	box-shadow: 1px 0px 10px #eee;
+}
+
+.founder .founder-img {
+	flex-grow: 1;
+}
+
+.founder .founder-img img {
+	width: 100%;
+}
+
+@media (min-width: 0) and (max-width: 992px) {
+	.founder .container {
+		display: grid;
+		grid-template-columns: repeat(1, minmax(100%, 1fr));
+	}
+
+	.stats-item:not(:first-child) {
+		border: none;
+		border-top: 2px solid #ddd;
+	}
+
+	.founder .founder-text {
+		padding: 0 .5em;
+	}
+}
