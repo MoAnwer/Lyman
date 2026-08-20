@@ -132,13 +132,3 @@ Contributions are welcome. A minimal workflow:
 2. Create a feature branch: git checkout -b feature/your-change
 3. Make changes and add tests where applicable.
 4. Open a pull request with a clear description of the change.
-
-## License
-Add a LICENSE file to this repository (for example MIT) and reference it here.
-
----
-
-If you want I can:
-- Resize or optimize the screenshots for faster README loading.
-- Add captions or short captions to each screenshot.
-- Add a small badge row (license, build, code size) at the top.
