@@ -116,7 +116,6 @@ Below are screenshots from the `screens/` folder (main branch). Use these to doc
 
 ![Screenshot 16](https://raw.githubusercontent.com/MoAnwer/Lyman/main/screens/16.jpg)
 
-> Tip: if README images load slowly on GitHub, consider creating smaller thumbnails in `layout/image/` and reference those instead.
 
 ## Where to look in code
 - index.php — landing page, feature and vision sections, shows how components are used and which images are referenced (feature-tile-icon-01..06.svg, card.png, projector.png, monitor.png)
